@@ -136,7 +136,7 @@ Arunannamalai Sujatha Bharath Raj
 
 📧 [arun03bt@gmail.com]
 
-🔗 [https://www.linkedin.com/in/arunannamalai-sb-823351344/](https://www.linkedin.com/in/arun-823351344/)
+🔗 [linkedin.com/in/arun-sujatha](https://www.linkedin.com/in/arun-sujatha)
 
 🐙 [https://github.com/Arun0364](https://github.com/Arun0364)
 
